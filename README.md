@@ -51,7 +51,7 @@ acton run wrappers-ts       # regenerate TypeScript wrappers (wrappers-ts/) for 
 
 ## Scripts (testnet)
 
-Scripts sign with a TON Connect wallet (Tonkeeper etc.). The session is saved in `build/sessions/`. Every input comes from an environment variable or is asked interactively. Amounts are in TON, e.g. `1.5`.
+Scripts sign with a TON Connect wallet (Keeper, formerly Tonkeeper, etc.). The session is saved in `build/sessions/`. Every input comes from an environment variable or is asked interactively. Amounts are in TON, e.g. `1.5`.
 
 ```bash
 acton run deploy-testnet                                     # prints VFT_MASTER
