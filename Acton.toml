@@ -39,6 +39,9 @@ vote-testnet = "acton script --net testnet --tonconnect scripts/vote.tolk"
 revoke-testnet = "acton script --net testnet --tonconnect scripts/revoke.tolk"
 donate-testnet = "acton script --net testnet --tonconnect scripts/donate.tolk"
 inspect-testnet = "acton script --fork-net testnet scripts/inspect.tolk"
+# mainnet: only the master deploy and inspection; the rest goes through the app
+deploy-mainnet = "acton script --net mainnet --tonconnect scripts/deploy.tolk"
+inspect-mainnet = "acton script --fork-net mainnet scripts/inspect.tolk"
 wrappers-ts = "acton wrapper --all --ts --output-dir wrappers-ts"
 
 [import-mappings]

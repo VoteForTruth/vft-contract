@@ -64,3 +64,12 @@ VFT_MASTER=<addr> VFT_VOTER=<wallet> acton run inspect-testnet  # read-only tree
 ```
 
 `VFT_MASTER` is optional: by default the master owned by the connected wallet is used.
+
+## Mainnet
+
+The master is deployed at `EQBAO9OYwjg7VbMv8osBr75DD8jmHCl_QXPdv7btz-aKpvYK` (2026-12-06). Only the master deploy and inspection have mainnet scripts; everything else goes through the app.
+
+```bash
+acton run deploy-mainnet                                     # signs with a mainnet wallet, prints VFT_MASTER
+VFT_MASTER=<addr> acton run inspect-mainnet                  # read-only tree dump
+```
